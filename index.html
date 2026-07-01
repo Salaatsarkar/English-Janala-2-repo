@@ -2,102 +2,201 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- logo and title -->
-    <title>English Janala | Best Platform for English Learning</title>
-    <link rel="shortcut icon" href="./assets/logo.png" type="image/x-icon">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- logo and title -->
+  <title>English Janala | Best Platform for English Learning</title>
+  <link rel="shortcut icon" href="./assets/logo.png" type="image/x-icon">
 
-    <!-- fontawesome link -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
-        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- fontawesome link -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
 
-    <!-- daisy and tailwind link -->
-    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <!-- daisy and tailwind link -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
-    <!-- google font link -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
-        rel="stylesheet">
-        <!-- css link -->
-        <link rel="stylesheet" href="./style/style.css">
+  <!-- google font link -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+  <!-- css link -->
+  <link rel="stylesheet" href="./style/style.css">
 </head>
 
 <body>
-    <!-- header section start -->
-    <header class="bg-[rgba(186,222,255,0.26)]">
-        <div class="navbar  shadow-sm  ">
-  <div class="navbar-start">
-    <div class="dropdown">
-      <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
-        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+  <!-- header section start -->
+  <header class="bg-[rgba(186,222,255,0.26)]">
+    <div class="navbar  shadow-sm  ">
+      <div class="navbar-start">
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+              stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" />
+            </svg>
+          </div>
+          <ul tabindex="-1" class="menu menu-sm dropdown-content  rounded-box z-1 mt-3 w-52 p-2 shadow">
+            <li><a href="" class=""><i class="fa-solid fa-circle-question"></i> FAQ</a></li>
+            <li><a href="" class=""><i class="fa-solid fa-book-open"></i>Learn</a></li>
+            <li><a href="" class=""><i class="fa-solid fa-arrow-right-from-bracket"></i>LogOut</a></li>
+          </ul>
+        </div>
+        <!-- navbar logo design start -->
+        <div class="flex items-center space-x-1">
+          <a href="" class="font-bold text-lg">English</a>
+          <img src="./assets/logo.png" alt="logo image">
+          <a href="" class="font-bangla font-semibold text-lg">জানালা</a>
+        </div>
+        <!-- navbar logo design end-->
+
       </div>
-      <ul
-        tabindex="-1"
-        class="menu menu-sm dropdown-content  rounded-box z-1 mt-3 w-52 p-2 shadow">
-        <li><a href="" class=""><i class="fa-solid fa-circle-question"></i> FAQ</a></li>
-        <li><a href="" class=""><i class="fa-solid fa-book-open"></i>Learn</a></li>
-        <li><a href="" class=""><i class="fa-solid fa-arrow-right-from-bracket"></i>LogOut</a></li>
-      </ul>
+      <div class="navbar-end hidden lg:flex">
+        <ul class="menu menu-horizontal px-1 space-x-2">
+          <li><a href="" class="btn btn-outline btn-primary"><i class="fa-solid fa-circle-question"></i> FAQ</a></li>
+          <li><a href="" class="btn btn-outline btn-primary"><i class="fa-solid fa-book-open"></i>Learn</a></li>
+          <li><a href="" class="btn btn-outline btn-primary"><i
+                class="fa-solid fa-arrow-right-from-bracket"></i>LogOut</a></li>
+
+        </ul>
+      </div>
+
     </div>
-    <!-- navbar logo design start -->
-   <div class="flex items-center space-x-1">
-     <a href="" class="font-bold text-lg">English</a>
-    <img src="./assets/logo.png" alt="logo image">
-    <a href="" class="font-bangla font-semibold text-lg">জানালা</a>
-   </div>
-     <!-- navbar logo design end-->
 
+  </header>
+  <!-- header section end -->
+
+  <!-- banner section start -->
+  <section
+    class="banner-section flex flex-col-reverse md:flex-row justify-between items-center w-11/12 mx-auto py-4 gap-5">
+    <div class="content flex-1 text-center md:text-left space-y-5">
+      <h1 class="text-2xl font-bold mb-5"><span class="text-sky-500">English </span>is Easy!!</h1>
+      <p class="font-bangla">আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা <br> আপনার দক্ষতা বাড়াতে
+        চান, আমাদের Interactive Lessons আপনাকে নিয়ে <br> যাবে অন্য একটি Level এ</p>
+
+      <!-- log in form start-->
+      <input class="px-4 py-2 rounded-md border-gray-300" type="text" placeholder="Enter Your Name"> <br>
+      <input class="px-4 py-2 rounded-md border-gray-300" type="password" name="" placeholder="Enter Your Password">
+      <br>
+      <button class="btn btn-primary">Get Started</button>
+
+
+      <!-- log in form end -->
+
+
+    </div>
+
+    <div class="image flex-1">
+      <img src="./assets/hero-student.png" alt="banner-image">
+    </div>
+
+
+
+  </section>
+
+  <!-- banner scetion end -->
+
+  <!-- vocubulary section start -->
+  <section class="">
+    <h2 class="text-4xl font-bold text-center mb-5"><span class="text-sky-500">Let's</span> Learn Vocabularies</h2>
+
+    <div id="load-level" class=" flex flex-wrap gap-5 mb-5 text-center justify-center">
+
+
+    </div>
+
+  </section>
+  <!-- vocubulary section end -->
+
+  <!-- word search section start -->
+   <div class="join flex justify-center items-center mb-6">
+  <div class="">
+    <label class="input validator join-item">
+      <input id="input-search" type="text" placeholder="search your vocubulary" required />
+    </label>
   </div>
-  <div class="navbar-end hidden lg:flex">
-    <ul class="menu menu-horizontal px-1 space-x-2">
-        <li><a href="" class="btn btn-outline btn-primary"><i class="fa-solid fa-circle-question"></i> FAQ</a></li>
-        <li><a href="" class="btn btn-outline btn-primary"><i class="fa-solid fa-book-open"></i>Learn</a></li>
-        <li><a href="" class="btn btn-outline btn-primary"><i class="fa-solid fa-arrow-right-from-bracket"></i>LogOut</a></li>
-     
-    </ul>
-  </div>
- 
+  <button id="btn-search" class="btn btn-primary join-item">Search</button>
 </div>
-
-    </header>
-    <!-- header section end -->
-
-    <!-- banner section start -->
-     <section class="banner-section flex flex-col-reverse md:flex-row justify-between items-center w-11/12 mx-auto py-4 gap-5">
-      <div class="content flex-1 text-center md:text-left space-y-5">
-        <h1 class="text-2xl font-bold mb-5"><span class="text-sky-500">English </span>is Easy!!</h1>
-        <p class="font-bangla">আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা <br> আপনার দক্ষতা বাড়াতে চান, আমাদের Interactive Lessons আপনাকে নিয়ে <br> যাবে অন্য একটি Level এ</p>
-
-        <!-- log in form start-->
-         <input class="px-4 py-2 rounded-md border-gray-300" type="text" placeholder="Enter Your Name"> <br>
-         <input class="px-4 py-2 rounded-md border-gray-300" type="password" name="" placeholder="Enter Your Password" > <br>
-         <button class="btn btn-primary">Get Started</button>
+   <!-- word search section end -->
 
 
-         <!-- log in form end -->
 
+
+
+
+  <!-- spinner section start -->
+
+  <section id="spinner" class="flex justify-center items-center hidden">
+    <span class="loading loading-spinner text-primary"></span>
+    <span class="loading loading-spinner text-secondary"></span>
+    <span class="loading loading-spinner text-accent"></span>
+    <span class="loading loading-spinner text-neutral"></span>
+    <span class="loading loading-spinner text-info"></span>
+    <span class="loading loading-spinner text-success"></span>
+    <span class="loading loading-spinner text-warning"></span>
+    <span class="loading loading-spinner text-error"></span>
+  </section>
+
+
+
+  <!-- spinner section end -->
+
+  <!-- word scetion start -->
+  <section class="bg-gray-100 w-11/12 mx-auto p-10 rounded-xl grid grid-cols-3 gap-3 mb-20" id="load-words">
+    <!-- make design for no selection next lesson -->
+    <div class="text-center col-span-full space-y-4 p-10">
+      <h2 class="font-bangla text-[rgba(121,113,107,1)]">আপনি এখনো কোন Lesson Select করেন নি</h2>
+      <h1 class="font-bangla font-medium text-4xl">একটি Lesson Select করুন।</h1>
+
+    </div>
+
+  </section>
+  <!-- word scetion end -->
+
+
+
+  <!-- modal design start -->
+
+  <!-- Open the modal using ID.showModal() method -->
+  <!-- <button class="btn" onclick="my_modal_5.showModal()">open modal</button> -->
+  <dialog id="modal_details" class="modal modal-bottom sm:modal-middle">
+    <div class="modal-box">
+      <div id="modal-container" class="space-y-5">
 
       </div>
 
-      <div class="image flex-1">
-        <img src="./assets/hero-student.png" alt="banner-image">
+
+      <div class="modal-action">
+        <form method="dialog">
+          <!-- if there is a button in form, it will close the modal -->
+          <button class="btn">Close</button>
+        </form>
       </div>
+    </div>
+  </dialog>
+  <!-- modal code end -->
 
 
 
-     </section>
-
-    <!-- banner scetion end -->
-
-    
 
 
-    <script src="./js/script.js"></script>
+
+  <script src="./js/script.js"></script>
 </body>
 
 </html>
+
+<!-- "word": "Eager",
+"meaning": "আগ্রহী",
+"pronunciation": "ইগার",
+"level": 1,
+"sentence": "The kids were eager to open their gifts.",
+"points": 1,
+"partsOfSpeech": "adjective",
+"synonyms": [
+"enthusiastic",
+"excited",
+"keen" -->
